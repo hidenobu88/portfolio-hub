@@ -1,0 +1,15 @@
+{
+  "slug": "recipe-box",
+  "title": "レシピ共有サービス",
+  "description": "自分だけのレシピを登録・共有できるサービス。材料からの検索、お気に入り登録、カテゴリ分類に対応。画像アップロードにも対応した本格的なフルスタックアプリです。",
+  "techTags": ["React", "TypeScript", "Spring Boot", "Java", "PostgreSQL"],
+  "category": "Webアプリ",
+  "githubUrl": "https://github.com/hidenobu0846/recipe-box",
+  "liveUrl": "https://recipe-box-demo.onrender.com",
+  "screenshot": "/screenshots/recipe-box.svg",
+  "status": "published",
+  "displayMode": "live",
+  "featured": false,
+  "createdAt": "2026-05-10",
+  "updatedAt": "2026-05-22"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "uefn-action-map",
+  "title": "UEFN アクションマップ プレイ動画",
+  "description": "UEFN（Fortniteクリエイティブ）で制作したアクションマップのプレイ紹介ショート動画。",
+  "platform": "UEFN",
+  "videoUrl": "https://example.com/uefn-video-placeholder",
+  "thumbnail": "/screenshots/uefn-action-map.svg",
+  "tags": ["UEFN", "Fortnite", "ショート動画"],
+  "status": "published",
+  "featured": true,
+  "createdAt": "2026-06-25",
+  "updatedAt": "2026-06-25"
+}

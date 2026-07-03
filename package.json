@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "自作アプリを集約して公開するポートフォリオ集約サイト",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @portfolio-hub/web",
+    "build": "npm run build --workspace @portfolio-hub/web",
+    "start": "npm run start --workspace @portfolio-hub/web",
+    "portfolio": "tsx packages/cli/src/index.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.2"
+  }
+}

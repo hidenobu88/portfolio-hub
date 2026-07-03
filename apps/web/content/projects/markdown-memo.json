@@ -1,0 +1,15 @@
+{
+  "slug": "markdown-memo",
+  "title": "Markdown メモ帳",
+  "description": "ブラウザだけで動く軽量な Markdown メモ帳。リアルタイムプレビュー、ローカル保存、ダーク/ライト切替に対応。バックエンド不要の静的アプリとして公開しています。",
+  "techTags": ["React", "TypeScript", "HTML/CSS"],
+  "category": "ツール",
+  "githubUrl": "https://github.com/hidenobu0846/markdown-memo",
+  "liveUrl": "https://markdown-memo-demo.vercel.app",
+  "screenshot": "/screenshots/markdown-memo.svg",
+  "status": "published",
+  "displayMode": "live",
+  "featured": false,
+  "createdAt": "2026-04-02",
+  "updatedAt": "2026-04-15"
+}

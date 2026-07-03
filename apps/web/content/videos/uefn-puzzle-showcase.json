@@ -1,0 +1,13 @@
+{
+  "slug": "uefn-puzzle-showcase",
+  "title": "UEFN パズルギミック紹介",
+  "description": "Verse スクリプトで組んだオリジナルギミックの動作紹介ショート動画。",
+  "platform": "UEFN",
+  "videoUrl": "https://example.com/uefn-video-placeholder",
+  "thumbnail": "/screenshots/uefn-puzzle-showcase.svg",
+  "tags": ["UEFN", "Verse", "ショート動画"],
+  "status": "published",
+  "featured": false,
+  "createdAt": "2026-06-10",
+  "updatedAt": "2026-06-10"
+}

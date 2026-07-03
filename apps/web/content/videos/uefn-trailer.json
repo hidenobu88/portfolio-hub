@@ -1,0 +1,13 @@
+{
+  "slug": "uefn-trailer",
+  "title": "自作マップ トレーラー",
+  "description": "公開したUEFNマップのトレーラー動画。世界観と主要ギミックをダイジェストで紹介。",
+  "platform": "UEFN",
+  "videoUrl": "https://example.com/uefn-video-placeholder",
+  "thumbnail": "/screenshots/uefn-trailer.svg",
+  "tags": ["UEFN", "トレーラー"],
+  "status": "published",
+  "featured": false,
+  "createdAt": "2026-05-30",
+  "updatedAt": "2026-05-30"
+}

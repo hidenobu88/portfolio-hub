@@ -1,0 +1,15 @@
+{
+  "slug": "task-manager",
+  "title": "タスク管理アプリ",
+  "description": "チームで使えるカンバン式のタスク管理アプリ。ドラッグ&ドロップでの進捗管理、担当者アサイン、期限通知に対応。Spring Boot の REST API と React フロントエンドで構成しています。",
+  "techTags": ["React", "TypeScript", "Spring Boot", "Java", "PostgreSQL"],
+  "category": "Webアプリ",
+  "githubUrl": "https://github.com/hidenobu0846/task-manager",
+  "liveUrl": "https://task-manager-demo.up.railway.app",
+  "screenshot": "/screenshots/task-manager.svg",
+  "status": "published",
+  "displayMode": "live",
+  "featured": true,
+  "createdAt": "2026-06-20",
+  "updatedAt": "2026-06-28"
+}

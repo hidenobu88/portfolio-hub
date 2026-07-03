@@ -1,0 +1,14 @@
+{
+  "slug": "habit-tracker",
+  "title": "習慣トラッカー（制作中）",
+  "description": "毎日の習慣を記録・可視化するアプリ。現在フロントエンドを実装中で、グラフ表示とデータ永続化を開発中です。未完成のため、まずはスクリーンショットのみ掲載しています。",
+  "techTags": ["React", "TypeScript"],
+  "category": "Webアプリ",
+  "githubUrl": "https://github.com/hidenobu0846/habit-tracker",
+  "screenshot": "/screenshots/habit-tracker.svg",
+  "status": "published",
+  "displayMode": "screenshot",
+  "featured": false,
+  "createdAt": "2026-06-28",
+  "updatedAt": "2026-06-30"
+}

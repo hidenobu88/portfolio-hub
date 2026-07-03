@@ -1,0 +1,18 @@
+{
+  "slug": "uefn-verse-studio",
+  "title": "UEFN & Verse 学習サイト",
+  "description": "Fortniteの島クリエイター向けに、UEFNとVerseでの実装方法を解説する学習コンテンツと技術記事を掲載するサイト。",
+  "techTags": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "category": "Webサイト",
+  "githubUrl": "https://github.com/hidenobu88/UEFN_Verse",
+  "screenshot": "/screenshots/uefn-verse-studio.jpg",
+  "status": "published",
+  "displayMode": "screenshot",
+  "featured": false,
+  "createdAt": "2026-07-03",
+  "updatedAt": "2026-07-03"
+}

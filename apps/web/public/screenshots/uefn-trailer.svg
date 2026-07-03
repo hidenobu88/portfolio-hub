@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-label="自作マップ トレーラー">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="1280" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.9">
+    <polygon points="120,700 360,380 600,700" opacity="0.5"/>
+    <polygon points="220,700 400,480 580,700" opacity="0.8"/>
+  </g>
+  <circle cx="360" cy="500" r="70" fill="#ffffff"/>
+  <polygon points="335,460 335,540 405,500" fill="#db2777"/>
+  <text x="360" y="980" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#ffffff">MAP TRAILER</text>
+  <text x="360" y="1030" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" fill="#fde68a">自作マップ トレーラー</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "木村 英信",
+  "title": "フルスタックエンジニア",
+  "bio": "Java / Spring Boot と React / TypeScript を軸に、Webアプリを企画から実装・公開まで一貫して作っています。ここでは Claude Code / Codex を活用して制作したアプリをまとめて掲載しています。",
+  "skills": ["Java", "Spring Boot", "TypeScript", "React", "PostgreSQL", "HTML/CSS", "Git/GitHub"],
+  "github": "https://github.com/hidenobu0846",
+  "contact": {
+    "email": "hidenobu0846@gmail.com"
+  }
+}

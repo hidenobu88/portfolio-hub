@@ -1,0 +1,12 @@
+{
+  "slug": "old-experiment",
+  "title": "実験メモ（非公開）",
+  "description": "status が draft のため一覧には表示されない例。未公開の下書き作品を隠しておけることを示すサンプルです。",
+  "techTags": ["Java"],
+  "category": "実験",
+  "status": "draft",
+  "displayMode": "screenshot",
+  "featured": false,
+  "createdAt": "2026-01-15",
+  "updatedAt": "2026-01-15"
+}

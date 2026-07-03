@@ -1,0 +1,5 @@
+{
+  "task-manager": { "state": "up", "checkedAt": "2026-07-01T09:00:00Z" },
+  "recipe-box": { "state": "sleeping", "checkedAt": "2026-07-01T09:00:00Z" },
+  "markdown-memo": { "state": "up", "checkedAt": "2026-07-01T09:00:00Z" }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="習慣トラッカー">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <text x="120" y="102" font-family="system-ui, sans-serif" font-size="44" font-weight="800" fill="#ffffff">習慣トラッカー</text>
+  <rect x="120" y="140" width="960" height="420" rx="20" fill="#ffffff" opacity="0.97"/>
+  <!-- bars -->
+  <g fill="#c4b5fd">
+    <rect x="180" y="380" width="70" height="140" rx="8"/>
+    <rect x="290" y="330" width="70" height="190" rx="8"/>
+    <rect x="400" y="410" width="70" height="110" rx="8"/>
+    <rect x="510" y="300" width="70" height="220" rx="8"/>
+    <rect x="620" y="360" width="70" height="160" rx="8"/>
+    <rect x="730" y="270" width="70" height="250" rx="8"/>
+    <rect x="840" y="340" width="70" height="180" rx="8"/>
+  </g>
+  <rect x="180" y="200" width="200" height="26" rx="6" fill="#ede9fe"/>
+  <!-- 制作中リボン -->
+  <rect x="760" y="180" width="220" height="52" rx="26" fill="#f59e0b"/>
+  <text x="870" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#ffffff">制作中</text>
+</svg>
