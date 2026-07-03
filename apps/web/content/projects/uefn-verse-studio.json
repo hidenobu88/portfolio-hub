@@ -9,9 +9,10 @@
   ],
   "category": "Webサイト",
   "githubUrl": "https://github.com/hidenobu88/UEFN_Verse",
+  "liveUrl": "https://thunderous-kashata-280b6e.netlify.app",
   "screenshot": "/screenshots/uefn-verse-studio.jpg",
   "status": "published",
-  "displayMode": "screenshot",
+  "displayMode": "live",
   "featured": false,
   "createdAt": "2026-07-03",
   "updatedAt": "2026-07-03"
